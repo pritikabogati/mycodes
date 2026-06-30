@@ -1,0 +1,82 @@
+   <!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+  <style>
+    .boxes {
+      background-color: red;
+      width: 700px;
+      height: 500px;
+      display: flex;
+      /* flex-direction: column-reverse; */
+      flex-direction: row;
+      gap: 10px;
+      flex-wrap: wrap;
+      align-items: flex-start;
+
+    }
+
+    /* Understand and implement every css flex and grid properties */
+
+    .boxes .box {
+      height: 100px;
+      width: 100px;
+      background-color: yellow;
+    }
+    .box:nth-child(5) {
+      background-color: azure;
+
+    }
+        .box:nth-child(4) {
+      background-color: azure;
+
+        }
+            .box:nth-child(2) {
+      background-color: azure;
+            }
+            .container {
+              display: flex;
+            }
+            .left {
+              background-color: yellow;
+             padding: 30px;
+             flex-grow: 1;
+            }
+            .right {
+              background-color: brown;
+              padding:30px;
+              flex-grow: 3;
+            }
+  </style>
+</head>
+
+<body>
+
+
+  <div class="boxes">
+    <div class="box">1</div>
+    <div class="box">2</div>
+    <div class="box">3</div>
+    <div class="box">4</div>
+    <div class="box">5</div>
+    <div class="box">5</div>
+    <div class="box">5</div>
+    <div class="box">5</div>
+    <div class="box">5</div>
+    <div class="box">5</div>
+    <div class="box">5</div>
+    <div class="box">5</div>
+    <div class="box">5</div>
+    <div class="box">5</div>
+    <div class="box">5</div>
+  </div>
+  
+
+</body>
+
+</html>
+</body>
+</html>
