@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1 id="myTitle">hello Javacsript</h1>
+    <button id="myBtn">hide Title</button>
+    <script>
+        let title=document.getElementById('myTitle');
+        let btn=document.getElementById('myBtn');
+        btn.addEventlistener('click',function(){
+            title.style.display="none";
+
+       
+        })
+        
+    </script>
+</body>
+</html>
