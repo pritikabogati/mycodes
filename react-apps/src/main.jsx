@@ -5,6 +5,8 @@ import { RouterProvider } from "react-router/dom";
 import RootLayout from "./layouts/RootLayouts";
 import Homepage from "./pages/Homepage";
 import './index.css'
+import NewDetailsPage from "./pages/NewDetailsPage";
+import RegisterPage from "./pages/RegisterPage";
 const router = createBrowserRouter([
   {
     path: "/",
@@ -16,6 +18,19 @@ const router = createBrowserRouter([
       }
     ]
   },
+  {
+    path:'/news-details/:newsId',
+    loader:async({params})=>{
+      return params
+    },
+    element:<NewDetailsPage/>
+},
+{
+  path:"register",
+  element:<RegisterPage />
+},
+  
+
   {
     path :'/about',
     element :<h1>This is about page</h1>
